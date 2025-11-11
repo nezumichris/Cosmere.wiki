@@ -88,6 +88,7 @@ Knife
 ### Opportunist: Once per round, when rolling a plot die you can re-roll and must use the new results. 
 
 ## Thief
+
 ### Cheap Shot
 Spend 1 focus to make an unarmed attack with Thievery vs. Cognitive, raising the stakes. On a hit, the target is Stunned.
 
